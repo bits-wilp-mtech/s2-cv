@@ -1,0 +1,26 @@
+# Lab 1 - Change It and See
+#
+# Everything the notebook imports, and nothing else.
+#
+#   pip install -r requirements.txt
+#
+# ON COLAB you need nothing at all. All four are already there.
+#
+# NO MODEL, NO GPU, NO DOWNLOAD. OpenCV finds and matches the keypoints
+# while you watch; every call takes about a second on an ordinary laptop.
+#
+# NO MATPLOTLIB. The notebook shows pictures with Pillow through
+# IPython.display, so there is one less thing to install.
+#
+# opencv-python is the right package here. Do NOT install opencv-python
+# and opencv-contrib-python together - they overwrite each other's cv2
+# and SIFT stops being importable. SIFT has been in the base package
+# since 4.4, so the contrib build is not needed.
+#
+# Tested on Python 3.10.20; the version used is beside each line.
+
+opencv-python>=4.4      # 4.13.0
+numpy>=1.24             # 2.2.6
+pillow>=9.0             # 11.1.0
+ipython>=7.0            # 8.30.0
+ipykernel
